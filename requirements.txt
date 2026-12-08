@@ -1,0 +1,2 @@
+# Core: tidak ada dependensi - cukup Python 3.10+ dan numpy untuk backend semantik
+numpy>=1.26

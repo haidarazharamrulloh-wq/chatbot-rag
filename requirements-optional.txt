@@ -1,0 +1,4 @@
+# Opsional - upgrade retrieval jadi semantik (pilih salah satu / keduanya)
+sentence-transformers>=3.0
+# model2vec>=0.3          # alternatif ringan pengganti sentence-transformers
+faiss-cpu>=1.8            # pencarian vektor cepat (fallback numpy tetap jalan tanpa ini)
